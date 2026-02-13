@@ -1,0 +1,25 @@
+[00:00:02.676] Server  LOG     ✓ Ready in 1805ms
+[00:00:03.835] Server  WARN    ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+[00:00:04.360] Server  ERROR   ⨯ "upstream image response failed for" "https://cardealer.potenzaglobalsolutions.com/elementor/wp-content/uploads/sites/2/2016/11/01.jpg" 404
+[00:00:04.369] Server  ERROR   ⨯ "upstream image response failed for" "https://cardealer.potenzaglobalsolutions.com/elementor/wp-content/uploads/sites/2/2016/11/04.jpg" 404
+[00:00:04.637] Server  ERROR   ⨯ "upstream image response failed for" "https://cardealer.potenzaglobalsolutions.com/elementor/wp-content/uploads/sites/2/2016/11/03.jpg" 404
+[00:00:04.639] Server  ERROR   ⨯ "upstream image response failed for" "https://cardealer.potenzaglobalsolutions.com/elementor/wp-content/uploads/sites/2/2016/11/06.jpg" 404
+[00:00:05.000] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:06.060] Browser WARN    Image with src "https://cardealer.potenzaglobalsolutions.com/elementor/wp-content/uploads/sites/2/2016/11/04.jpg" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height.
+[00:00:06.060] Browser WARN    Image with src "https://cardealer.potenzaglobalsolutions.com/elementor/wp-content/uploads/sites/2/2016/11/01.jpg" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height.
+[00:00:06.061] Browser WARN    Image with src "https://cardealer.potenzaglobalsolutions.com/elementor/wp-content/uploads/sites/2/2016/11/03.jpg" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height.
+[00:00:06.061] Browser WARN    Image with src "https://cardealer.potenzaglobalsolutions.com/elementor/wp-content/uploads/sites/2/2016/11/06.jpg" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height.
+[00:00:08.392] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:08.495] Server  ERROR   ⨯ "upstream image response failed for" "https://cardealer.potenzaglobalsolutions.com/elementor/wp-content/uploads/sites/2/2016/11/04.jpg" 404
+[00:00:08.500] Server  ERROR   ⨯ "upstream image response failed for" "https://cardealer.potenzaglobalsolutions.com/elementor/wp-content/uploads/sites/2/2016/11/01.jpg" 404
+[00:00:08.921] Server  ERROR   ⨯ "upstream image response failed for" "https://cardealer.potenzaglobalsolutions.com/elementor/wp-content/uploads/sites/2/2016/11/03.jpg" 404
+[00:00:08.932] Server  ERROR   ⨯ "upstream image response failed for" "https://cardealer.potenzaglobalsolutions.com/elementor/wp-content/uploads/sites/2/2016/11/06.jpg" 404
+[00:05:19.424] Server  LOG     ✓ Compiled in 475ms
+[00:09:42.153] Server  ERROR   ⨯ ReferenceError: Link is not defined
+[00:09:43.053] Browser ERROR   uncaughtError: ReferenceError: Link is not defined
+[00:10:00.977] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:10:03.740] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:03.914] Browser WARN    Image with src "/_next/static/media/2.6916478a.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:10:03.914] Browser WARN    Image with src "/_next/static/media/3.c3c309a0.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:10:03.914] Browser WARN    Image with src "/_next/static/media/4.a43b1aeb.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:10:03.914] Browser WARN    Image with src "/_next/static/media/5.177442bd.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
