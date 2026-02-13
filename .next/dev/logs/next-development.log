@@ -23,3 +23,35 @@
 [00:10:03.914] Browser WARN    Image with src "/_next/static/media/3.c3c309a0.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
 [00:10:03.914] Browser WARN    Image with src "/_next/static/media/4.a43b1aeb.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
 [00:10:03.914] Browser WARN    Image with src "/_next/static/media/5.177442bd.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:14:57.256] Server  ERROR   ⨯ ReferenceError: props is not defined
+[00:14:57.965] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:58.104] Browser ERROR   uncaughtError: ReferenceError: props is not defined
+[00:14:58.716] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:14:59.057] Server  ERROR   ⨯ ReferenceError: props is not defined
+[00:14:59.136] Server  LOG     ✓ Compiled in 186ms
+[00:14:59.140] Browser ERROR   unhandledRejection: Error: No link element found for chunk /_next/static/chunks/src_app_globals_91e4631d.css
+[00:14:59.521] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:59.650] Browser ERROR   uncaughtError: ReferenceError: props is not defined
+[00:15:15.861] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:15:15.861] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./src/components/ThemeProvider.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:15:15.863] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:15:16.051] Server  LOG     ✓ Compiled in 56ms
+[00:15:17.070] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:18.060] Browser WARN    Image with src "/_next/static/media/2.6916478a.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:15:18.060] Browser WARN    Image with src "/_next/static/media/3.c3c309a0.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:15:18.060] Browser WARN    Image with src "/_next/static/media/4.a43b1aeb.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:15:18.060] Browser WARN    Image with src "/_next/static/media/5.177442bd.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:15:47.174] Server  LOG     ✓ Compiled in 172ms
+[00:16:22.404] Server  LOG     ✓ Compiled in 68ms
+[00:16:23.040] Browser ERROR   ./src/app/page.tsx:15:19
+Parsing ecmascript source code failed
+  13 |     return (
+  14 |         {/* Hero Section */ }
+> 15 |         < section className = "relative min-h-[90vh] flex items-center pt-20 overflow-hidden bg-white dark:bg-zinc-900 transition-colors duration-500" >
+     |                   ^^^^^^^^^
+  16 |
+  17 |             {/* Background Pattern/Elements */ }
+  18 |             < div className = "absolute inset-0 z-0 pointer-events-none" >
+
+Expected ',', got 'ident'
+[00:16:58.010] Server  LOG     ✓ Compiled in 71ms
